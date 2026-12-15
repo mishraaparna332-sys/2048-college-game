@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8ef">
+  <title>2048 Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="header">
+      <h1>2048</h1>
+      <div class="scores">
+        <div class="score-box"><span>Score</span><strong id="score">0</strong></div>
+        <div class="score-box"><span>Best</span><strong id="best">0</strong></div>
+      </div>
+    </header>
+
+    <div class="actions">
+      <p>Join the numbers and get to the <strong>2048 tile!</strong></p>
+      <button id="new-game" type="button">New Game</button>
+    </div>
+
+    <section class="board-wrap" aria-label="2048 game board">
+      <div id="board" class="board"></div>
+      <div id="overlay" class="overlay" hidden>
+        <div class="overlay-card">
+          <h2 id="overlay-title">Game over!</h2>
+          <p id="overlay-message"></p>
+          <button id="overlay-button" type="button">Try Again</button>
+        </div>
+      </div>
+    </section>
+
+    <p class="instructions"><strong>How to play:</strong> Use your arrow keys or W A S D. On mobile, swipe on the board.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
